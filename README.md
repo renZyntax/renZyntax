@@ -1,4 +1,4 @@
-## Hola, soy Renzo
+## Hola, soy Renzo Diaz
 
 *Junior backend developer in Lima, Peru. I work with Python. This profile is written in Spanish.*
 
