@@ -18,4 +18,4 @@ Python, Django REST, PostgreSQL, SQLite, Git, Claude Code y zsh, en macOS y Linu
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/renzoenriquediaz)
+[Portafolio](https://renzyntax.github.io) · [LinkedIn](https://www.linkedin.com/in/renzoenriquediaz)
