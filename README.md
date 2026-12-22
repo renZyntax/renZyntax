@@ -25,18 +25,24 @@ Trabajo en la terminal y con Git por ramas: defino cada cambio, lo reviso y solo
 ### Herramientas
 
 <p>
-  <a href="https://renzyntax.github.io/habilidades/"><img src="logos/python.png" width="69" alt="Python"></a><a
-     href="https://renzyntax.github.io/habilidades/"><img src="logos/javascript.png" width="69" alt="JavaScript"></a><a
-     href="https://renzyntax.github.io/habilidades/"><img src="logos/html.png" width="69" alt="HTML"></a><a
-     href="https://renzyntax.github.io/habilidades/"><img src="logos/css.png" width="69" alt="CSS"></a><a
-     href="https://www.djangoproject.com/"><img src="logos/django.png" width="69" alt="Django"></a><a
-     href="https://renzyntax.github.io/habilidades/"><img src="logos/postgresql.png" width="69" alt="PostgreSQL"></a><a
-     href="https://renzyntax.github.io/habilidades/"><img src="logos/sqlite.png" width="69" alt="SQLite"></a><a
-     href="https://renzyntax.github.io/habilidades/"><img src="logos/git.png" width="69" alt="Git"></a>
+  <a href="https://renzyntax.github.io/habilidades/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/python.png"><img src="logos/python.png" width="69" alt="Python"></picture></a><a
+     href="https://renzyntax.github.io/habilidades/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/javascript.png"><img src="logos/javascript.png" width="69" alt="JavaScript"></picture></a><a
+     href="https://renzyntax.github.io/habilidades/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/html.png"><img src="logos/html.png" width="69" alt="HTML"></picture></a><a
+     href="https://renzyntax.github.io/habilidades/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/css.png"><img src="logos/css.png" width="69" alt="CSS"></picture></a><a
+     href="https://www.djangoproject.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/django.png"><img src="logos/django.png" width="69" alt="Django"></picture></a><a
+     href="https://renzyntax.github.io/habilidades/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/postgresql.png"><img src="logos/postgresql.png" width="69" alt="PostgreSQL"></picture></a><a
+     href="https://renzyntax.github.io/habilidades/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/sqlite.png"><img src="logos/sqlite.png" width="69" alt="SQLite"></picture></a><a
+     href="https://renzyntax.github.io/habilidades/"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/noche/git.png"><img src="logos/git.png" width="69" alt="Git"></picture></a>
 </p>
 
 Python, JavaScript, HTML, CSS, Django REST, PostgreSQL, SQLite, Git, Claude Code y zsh, en macOS y Linux.
 
 ### Contacto
 
-[Portafolio](https://renzyntax.github.io) · [LinkedIn](https://www.linkedin.com/in/renzoenriquediaz) · [enrique.db69@gmail.com](mailto:enrique.db69@gmail.com)
+<p>
+  <a href="https://renzyntax.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="botones/noche/portafolio.png"><img src="botones/portafolio.png" width="101" alt="Portafolio"></picture></a><a
+     href="https://www.linkedin.com/in/renzoenriquediaz"><picture><source media="(prefers-color-scheme: dark)" srcset="botones/noche/linkedin.png"><img src="botones/linkedin.png" width="92" alt="LinkedIn"></picture></a><a
+     href="mailto:enrique.db69@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="botones/noche/correo.png"><img src="botones/correo.png" width="83" alt="Correo"></picture></a>
+</p>
+
+[enrique.db69@gmail.com](mailto:enrique.db69@gmail.com)
