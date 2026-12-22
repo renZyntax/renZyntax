@@ -24,6 +24,17 @@ Trabajo en la terminal y con Git por ramas: defino cada cambio, lo reviso y solo
 
 ### Herramientas
 
+<p>
+  <a href="https://renzyntax.github.io/habilidades/"><img src="logos/python.png" width="69" alt="Python"></a><a
+     href="https://renzyntax.github.io/habilidades/"><img src="logos/javascript.png" width="69" alt="JavaScript"></a><a
+     href="https://renzyntax.github.io/habilidades/"><img src="logos/html.png" width="69" alt="HTML"></a><a
+     href="https://renzyntax.github.io/habilidades/"><img src="logos/css.png" width="69" alt="CSS"></a><a
+     href="https://www.djangoproject.com/"><img src="logos/django.png" width="69" alt="Django"></a><a
+     href="https://renzyntax.github.io/habilidades/"><img src="logos/postgresql.png" width="69" alt="PostgreSQL"></a><a
+     href="https://renzyntax.github.io/habilidades/"><img src="logos/sqlite.png" width="69" alt="SQLite"></a><a
+     href="https://renzyntax.github.io/habilidades/"><img src="logos/git.png" width="69" alt="Git"></a>
+</p>
+
 Python, JavaScript, HTML, CSS, Django REST, PostgreSQL, SQLite, Git, Claude Code y zsh, en macOS y Linux.
 
 ### Contacto
