@@ -6,8 +6,18 @@ Soy desarrollador backend junior y trabajo con Python. Empecé en soporte técni
 
 Trabajo en la terminal y con Git por ramas: defino cada cambio, lo reviso y solo lo fusiono si pasa las pruebas automatizadas.
 
+<p align="center">
+  <a href="https://renzyntax.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="workspace-noche.gif">
+      <img src="workspace-dia.gif" width="480" alt="Mi workspace en 3D, hecho de cubitos: programo en mi Mac mientras mi gata Stella camina por la alfombra. Abre mi portafolio.">
+    </picture>
+  </a>
+</p>
+
 ### En qué trabajo
 
+- [renzyntax.github.io](https://renzyntax.github.io) es mi portafolio, que definí y dirigí. Un script en Python genera las páginas y otro arma mi workspace en 3D, el de arriba, donde programo mientras mi gata Stella pasea. GitHub Actions lo publica solo si pasan las pruebas. El [repositorio](https://github.com/renZyntax/renzyntax.github.io) es público.
 - [kitty-estilo-hyprland](https://github.com/renZyntax/kitty-estilo-hyprland) es mi terminal en Mac, que se maneja como Hyprland. Un script en Python reparte los paneles de kitty, y el repo trae también zsh, Neovim, yazi y un instalador.
 - Construyo el software de la granja de mi familia: FincaCore, una aplicación de escritorio en Python con permisos por rol y cerca de 500 pruebas, y una API de pedidos con Django REST y PostgreSQL. Las dos siguen en desarrollo y sus repositorios son privados.
 - Dirigí y publiqué [organicscience.pe](https://organicscience.pe), el sitio B2B de una empresa peruana, con catálogo, cotizaciones y versión en inglés. El repositorio es privado.
@@ -18,4 +28,4 @@ Python, Django REST, PostgreSQL, SQLite, Git, Claude Code y zsh, en macOS y Linu
 
 ### Contacto
 
-[Portafolio](https://renzyntax.github.io) · [LinkedIn](https://www.linkedin.com/in/renzoenriquediaz)
+[Portafolio](https://renzyntax.github.io) · [LinkedIn](https://www.linkedin.com/in/renzoenriquediaz) · [enrique.db69@gmail.com](mailto:enrique.db69@gmail.com)
